@@ -63,7 +63,3 @@ sudo GenBerry -u
 ```
 
 ## What you need ?
-
-## Options
-
-## Use cases
