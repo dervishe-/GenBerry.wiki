@@ -2,7 +2,7 @@
 
 ## What is it ?
 
-GenBerry build a minimal Gentoo system for several Raspberry Pi board models.
+GenBerry build a minimal Gentoo system for several Raspberry Pi boards.
 Actually the tested models are:
 
 * Pi Zero v1.3 (2015)
@@ -13,12 +13,12 @@ Actually the tested models are:
 * Pi 3B+ v? (20??)
 * Pi 4B (2018)
 
-GenBerry is basically a bash script which use only common tools found on every Linux distribution or BSD system. Only the name of the cross toolchains used could change depending on the system used. It is self sufficient, no dependencies.
+GenBerry is basically a bash script which use only common tools found on every Linux distribution or BSD system. Only the name of the cross toolchains used could change depending on the distribution used.
 
 ## Several way to make the system
 
 You can build the Gentoo system following three different ways:
-1. **Create a sdcard**: you plug a sdcard in your computer and execute the script. At the end, you will have a working system on the card. Just plug the card in the raspberry, boot and voilà ! Well, you have one or two steps to do after the first boot. If you just have to make on card, you should use this solution.
+1. **Create a sdcard**: you plug a sdcard in your computer and execute the script. At the end, you will have a working system on the card. Just plug the card in the raspberry, boot and voilà ! Well, you have one or two steps to do after the first boot. If you just have to make one card, you should use this solution.
 
 For this method, you will have to use the `-d` option:
 ```bash
