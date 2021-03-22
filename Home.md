@@ -18,10 +18,10 @@ Actually the tested models are:
 
 GenBerry is basically a bash script which use only common tools found on every Linux distribution or BSD system. Only the name of the cross toolchains used could change depending on the distribution used.
 
-## [Several way to build the system](../Several-way-to-build-the-system) ##
+## [Several way to build the system](../wiki/Several-way-to-build-the-system) ##
 
-## [Access to the Pi](../Access-to-the-Pi) ##
+## [Access to the Pi](../wiki/Access-to-the-Pi) ##
 
-## [Use of qemu](../Use-of-qemu) ##
+## [Use of qemu](../wiki/Use-of-qemu) ##
 
-## [Options description](../Options) ##
+## [Options description](../wiki/Options) ##
