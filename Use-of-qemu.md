@@ -1,5 +1,7 @@
 # QEMU
 
+**Actually, this apply only for gentoo hosts, because you need to create de gentoo package for static qemu.**
+
 If you use a raspberry pi version prior to 4, you may want to make your own tuning and compilations on your host instead of on your board. The `--use-qemu` option will allow that. In order to use this option, you will need the package `app-emulation/qemu`.
 
 ## Setup your host
