@@ -45,4 +45,4 @@ sudo GenBerry --enable-serial
 |Need ssh| X | X | |
 |Internet access| X | X | |
 |Watch live boot| | | X |
-|Connection| | | |
+|Connection|![Ethernet connection](https://raw.githubusercontent.com/dervishe-/GenBerry/develop/Medias/GB_ethernet.webp)|![USB connection](https://raw.githubusercontent.com/dervishe-/GenBerry/develop/Medias/GB_usb.webp)|![Serial connection](https://raw.githubusercontent.com/dervishe-/GenBerry/develop/Medias/GB_serial.webp)|
