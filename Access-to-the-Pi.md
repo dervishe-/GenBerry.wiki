@@ -1,3 +1,5 @@
+If you have a screen and a keyboard plugged in your Pi, you can access directly to it. This is in case you do not have the required devices.
+
 Following your needs and the raspberry pi model, you will have to communicate with it. As wpa_supplicant isn't include in the stage 3, you can't use Wifi connection after the first boot if the `--use-qemu` isn't used for the build. But we have three others way to do it.
 
 ## Ethernet connection
