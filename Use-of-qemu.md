@@ -1,0 +1,34 @@
+# QEMU
+
+If you use a raspberry pi version prior to 4, you may want to make your own tuning and compilations on your host instead of on your board. The `--use-qemu` option will allow that. In order to use this option, you will need the package `app-emulation/qemu`.
+
+## Setup your host
+
+You have to install qemu compiled statically and built as a package. As root do the following:
+```bash
+echo app-emulation/qemu static-user qemu_user_targets_aarch64 qemu_user_targets_arm >> /etc/portage/package.use/qemu
+emerge qemu
+quickpkg qemu
+```
+Then make sure your kernel have the binfmt options activated (built into or as modules)
+```bash
+CONFIG_BINFMT_ELF=y # or =m
+CONFIG_COMPAT_BINFMT_ELF=y # or =m
+CONFIG_BINFMT_SCRIPT=y # or =m
+CONFIG_BINFMT_MISC=y # or =m
+```
+and that's all.
+
+## Make it do what you want
+
+GenBerry will use this [post installation file](../blob/develop/Configs/postinst.conf) to perform some compilation tasks on the host. You can modify it and add some other operations to it.
+
+If you want to add some operations, just add one action by line.
+
+## Debug
+
+This part of the GenBerry work could be very long depending on the content of the `postinst.conf` file. Thus you could have the impression the the script is stuck. To verify, do not hesitate to check the logs with:
+```bash
+tail -f /the/location/to/builder.log
+```
+The location of this log file is indicated in the script announce at the beginning.
