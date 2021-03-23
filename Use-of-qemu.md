@@ -23,9 +23,13 @@ and that's all.
 
 ## Make it do what you want
 
-GenBerry will use this [post installation file](../blob/develop/Configs/postinst.conf) to perform some compilation tasks on the host. You can modify it and add some other operations to it.
+GenBerry will use this [post installation file](../blob/develop/Configs/postinst.conf) to perform some compilation tasks on the host. You can modify it and add some other operations to it. The important thing to note is that this file **MUST END WITH** `exit`
 
 If you want to add some operations, just add one action by line.
+
+## Notice
+
+In order to circumvent this [bug](https://bugs.launchpad.net/qemu/+bug/1829459) the script will add `FEATURES="-pid-sandbox"` to the `make.conf` file in the chrooted environment. Once the card has booted, you can get rid of this line.
 
 ## Debug
 
