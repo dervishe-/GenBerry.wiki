@@ -1,7 +1,3 @@
-To access to your pi
-
-Following your needs and the raspberry pi model, you will have to communicate with it.
-
 ## Overview
 
 | |Wireless|Ethernet|USB tethering|Serial|
