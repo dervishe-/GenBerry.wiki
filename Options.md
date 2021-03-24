@@ -2,20 +2,20 @@
 
 | Option | Argument | Values | Description |
 |:------:|:--------:|--------|-------------|
-|-h| | |display the help message describing the options|
-|-b|type|0, 0W, 1, 2, 3, 3P, `4`|Type of the board: 0 *(Pi0)*, 0W *(Pi0W)*, 1 *(Pi1)*, 2 *(Pi2)*, 3 *(Pi3)*, 3P *(Pi3B+)*, 4 *(4B)*|
-|-m|dir|`/tmp/bldGenPiImg-XXXXXXXXXX`|Set the working directory.|
-|-B|branch|`rpi-X.XX.y`|Install a specific kernel branch (from rPi kernel github repository).|
+|-h| | |Display the help message describing the options|
 |-d|device|`/dev/mmcblk0`|Device to use for install.|
-|-k|lang|`fr`|Lang for the keymaps.|
+|-b|type|0, 0W, 1, 2, 3, 3P, `4`|Type of the board: 0 *(Pi0)*, 0W *(Pi0W)*, 1 *(Pi1)*, 2 *(Pi2)*, 3 *(Pi3)*, 3P *(Pi3B+)*, 4 *(4B)*|
+|-M|size|32, `64`|Architecture 32 or 64 bits. **This apply only on rPi 3, 3P and 4**|
+|-B|branch|`rpi-X.XX.y`|Install a specific kernel branch (from rPi kernel github repository).|
 |-c|file|/path/to/cfg|Use your own kernel config file.|
+|-k|lang|`fr`|Lang for the keymaps.|
 |-H|hostname|`gibolin`|Fix the hostname.|
 |-t|timezone|`Europe/Paris`|Fix the timezone.|
 |-f|filesystem|f2fs, `ext4`|Filesystem for the root partition.|
 |-C|file|/path/to/cfg|Use your own config.txt file.|
-|-M|size|32, `64`|Architecture 32 or 64 bits. **This apply only on rPi 3, 3P and 4**|
-|-F|file|/path/to/cfg|Use your own fstab file. **This only concern you if you choose the -T option.**|
+|-F|file|/path/to/cfg|Use your own fstab file. **You are concerned only if you have chosen the --build-tarball option.**|
 |-w|file|/path/to/cfg|Use your own wpa_supplicant.conf file|
+|-m|dir|`/tmp/bldGenPiImg-XXXXXXXXXX`|Set the working directory.|
 
 (Defaults value in the table above are `highlighted`)
 
