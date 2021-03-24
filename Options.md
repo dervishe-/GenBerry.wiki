@@ -33,5 +33,3 @@
 |--enable-sshd|Enable sshd server with root connections allowed. If ssh-add -L give a record it will be use for the connection, else use the password.|
 |--set-root-pw|Choose your root password. You will be asked to type it. The characters won't appear when you will type. The password is not stored in clear. It will directly be used to generate the hash.|
 |--use-qemu|Use qemu to compile packages on host. Replace the use of the firstRun script.|
-
-(Defaults value in the table above are `highlighted`)
