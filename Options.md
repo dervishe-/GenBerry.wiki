@@ -8,13 +8,14 @@
 |-B|branch|`rpi-X.XX.y`|Install a specific kernel branch (from rPi kernel github repository).|
 |-d|device|`/dev/mmcblk0`|Device to use for install.|
 |-k|lang|`fr`|Lang for the keymaps.|
-|-c|file|`/path/to/cfg`|Use your own kernel config file.|
+|-c|file|/path/to/cfg|Use your own kernel config file.|
 |-H|hostname|`gibolin`|Fix the hostname.|
 |-t|timezone|`Europe/Paris`|Fix the timezone.|
 |-f|filesystem|f2fs, `ext4`|Filesystem for the root partition.|
-|-C|file|`/path/to/cfg`|Use your own config.txt file.|
+|-C|file|/path/to/cfg|Use your own config.txt file.|
 |-M|size|32, `64`|Architecture 32 or 64 bits. **This apply only on rPi 3, 3P and 4**|
-|-F|file|`/path/to/cfg`|Use your own fstab file. **This only concern you if you choose the -T option.**|
+|-F|file|/path/to/cfg|Use your own fstab file. **This only concern you if you choose the -T option.**|
+|-w|file|/path/to/cfg|Use your own wpa_supplicant.conf file|
 
 (Defaults value in the table above are `highlighted`)
 
