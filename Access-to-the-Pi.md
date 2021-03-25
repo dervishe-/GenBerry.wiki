@@ -45,3 +45,5 @@ This option might disable the bluetooth on Pi 3B, 3B+ and 4.
 ```bash
 sudo GenBerry --enable-serial
 ```
+To connect your Pi to the computer using the serial console, you have to use a USB-Serial converter like this one:
+![picture of the converter](https://raw.githubusercontent.com/dervishe-/GenBerry/develop/Medias/USB-Serial.webp)
