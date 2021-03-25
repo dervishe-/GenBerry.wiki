@@ -53,6 +53,7 @@ You only meed 3 connectors (Don't connect the +3.3V and/or +5V):
 * GND
 * TX
 * RX
+
 As always, the `RX` connector of the Pi is linked to the `TX` connector on the USB and vice-versa.
 Once you have connected your USB-Serial converter, you will have on your host a device: `/dev/ttyUSBX` or `/dev/ttyAMAX` where `X` stands for 0 or 1, 2 ...
 Using this device, you will be able to connect to your pi on your host with for instance `minicom`
