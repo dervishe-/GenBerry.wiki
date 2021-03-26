@@ -29,7 +29,7 @@ If you want to add some operations, just add one action by line.
 
 ## Notice
 
-In order to circumvent this [bug](https://bugs.launchpad.net/qemu/+bug/1829459) the script will add `FEATURES="-pid-sandbox"` to the `make.conf` file in the chrooted environment. Once the card has booted, you can get rid of this line.
+In order to circumvent this [bug](https://bugs.launchpad.net/qemu/+bug/1829459) the script will add `FEATURES="-pid-sandbox"` to the `make.conf` file in the chrooted environment. Once the card has booted, **you can get rid of this option**.
 
 ## Debug
 
