@@ -43,7 +43,7 @@ The solution is to build a template which will be executed during the generation
 
 As an example i wrote a [pidp11 template](../blob/develop/Templates/pidp11) which turn your raspberry pi in a PDP11 (work based on the awesome work from [Oscar Vermeulen](https://obsolescence.wixsite.com/obsolescence/pidp-11-building-instructions) :)
 
-[Here](../wiki/Template) you will find a more detailed about the existing templates
+[Here](../wiki/Templates) you will find a more detailed about the existing templates
 
 ## [Several ways to build the system](../wiki/Several-ways-to-build-the-system) ##
 
