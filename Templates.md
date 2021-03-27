@@ -21,4 +21,4 @@ Options Description:
 
 To use it, you will have to set a password for the pi user via your first root connection. Then login as `pi` with the new password
 and you will normally see this:
-[pidp11 boot screen](https://raw.githubusercontent.com/dervishe-/GenBerry/develop/Medias/pidp11_boot.webp) 
+![pidp11 boot screen](https://raw.githubusercontent.com/dervishe-/GenBerry/develop/Medias/pidp11_boot.webp) 
