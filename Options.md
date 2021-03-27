@@ -16,6 +16,7 @@
 |-F|file|/path/to/cfg|Use your own fstab file. **You are concerned only if you have chosen the --build-tarball option.**|
 |-w|file|/path/to/cfg|Use your own wpa_supplicant.conf file|
 |-m|dir|`/tmp/bldGenPiImg-XXXXXXXXXX`|Set the working directory.|
+|-T|Template|pidp11|Specify a template to build a specific image.|
 
 (Defaults value in the table above are `highlighted`)
 
