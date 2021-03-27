@@ -16,7 +16,7 @@ If the pi has wifi onboard, you can use it to connect the pi to your network. Ju
 sudo GenBerry -w /your/wpa_supplicant.conf --enable-sshd
 ```
 This `--enable-sshd` option, will register `sshd` in the default runlevel and will tune the login options:
-1. if it find a public ssh key, it will import it and config the `sshd` to allow root connection only with his key,
+1. if it find a public ssh key, it will import it and config the `sshd` to allow root connection only with a key,
 2. It will allow root connections with a password.
 
 
