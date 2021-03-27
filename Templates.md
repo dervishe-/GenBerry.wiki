@@ -19,4 +19,6 @@ Options Description:
 * **--enable-sshd**: Useful to communicate with your pi except if you have keyboard and a screen.
 * **-f f2fs**: Use the f2fs filesystem. This is a mitigation for this [bug](https://bugs.gentoo.org/681790#c10).
 
- 
+To use it, you will have to set a password for the pi user via your first root connection. Then login as `pi` with the new password
+and you will normally see this:
+[pidp11 boot screen](../blob/develop/Medias/pidp11_boot.webp) 
