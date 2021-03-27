@@ -20,8 +20,10 @@ GenBerry is basically a bash script which use only common tools found on every L
 
 ## [Several ways to build the system](../wiki/Several-ways-to-build-the-system) ##
 
-## [Access to the Pi](../wiki/Access-to-the-Pi) ##
+## [Acces to the Pi](../wiki/Networking) ##
+
+## [Localize your Pi](../wiki/Localization) ##
 
 ## [Use of qemu](../wiki/Use-of-qemu) ##
 
-## [Options description](../wiki/Options) ##
+## [Options list and description](../wiki/Options) ##
