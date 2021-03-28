@@ -26,7 +26,7 @@
 |:------:|-------------|
 |--help|Display the help message and the options list.|
 |--add-kernel-src |Copy the kernel sources on the card, Beware that this will run make distclean on the actual sources.|
-|--add-portage|Copy the portage tree.|
+|--no-portage|Don't install the portage tree.|
 |--build-image|Build an image to burn on the media.|
 |--build-tarball|Build a tarball to expand on a pre-formated media. **If you don't provide an fstab file via the -F option. You will need to install it after and tune your /boot/cmdline.txt.**|
 |--enable-serial|Enable serial communications. Might disable bluetooth on some boards.|
