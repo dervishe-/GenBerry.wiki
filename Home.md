@@ -24,13 +24,14 @@ You can customize the final image using the CLI options, the configuration files
 
 ### Command line options
 
-In this [page](../wiki/Options) you will find the complete description of the several options. You have the short options which require an argument and the long options which doesn't. As you will notice, the command line you will have to use to generate a specific system could be very long. To shorten it, you could use the configuration files.
+In this [page](Options) you will find the complete description of the several options. You have the short options which require an argument and the long options which doesn't. As you will notice, the command line you will have to use to generate a specific system could be very long. To shorten it, you could use the configuration files.
+
+You can use the charts on [this page](Which-options-to-use-%3F)
 
 ### Configuration files
 
 All the configuration files are located in the [Configs](../blob/develop/Configs) directory. There are three types of configuration files:
 1. [GenBerry.cfg](../blob/develop/Configs/GenBerry.cfg): Here you can fully customize your future image. It allow you to fix the localization, the networking, the device, the partition scheme, the filesystems used, etc. All the modifications registered in this file are permanent (well until another config modification). You can use it to fix the values you will use for all your rpi boards (as localization for instance) and use the CLI options for the specifics details. 
-You can use the charts on ![this page](Which-options-to-use-%3F)
 
 2. [firstRun.start](../blob/develop/Configs/firstRun.start): This is the script executed during the first boot if you didn't used the `--use-qemu` option and if your rpi has a network access (`eth0` or `wlan0`). By default, it setup the connections , fix the time, delete itself and reboot. You can customize it but keep in mind that as it doesn't have a stop script, this "service" is meant to be used only one time. If you want something permanent, just write your own `/etc/local.d/` scripts.
 
