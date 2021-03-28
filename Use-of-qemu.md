@@ -23,8 +23,7 @@ and that's all.
 
 ## Make it do what you want
 
-GenBerry will use this [post installation file](../blob/develop/Configs/postinst.conf) to perform some compilation tasks on the host. You can modify it and add some other operations to it. The important thing to note is that this file **MUST END WITH** `exit`
-
+GenBerry will use this [template file](../blob/develop/Templates/default) to perform some compilation tasks on the host after the first boot. You can modify it and add some other operations to it. Or if you want a cleaner solution, write a [template](Templates) and use it.
 If you want to add some operations, just add one action by line.
 
 ## Notice
@@ -33,7 +32,7 @@ In order to circumvent this [bug](https://bugs.launchpad.net/qemu/+bug/1829459) 
 
 ## Debug
 
-This part of the GenBerry work could be very long depending on the content of the `postinst.conf` file. Thus you could have the impression the the script is stuck. To verify, do not hesitate to check the logs with:
+This part of the GenBerry work could be very long depending on the content of the `default` template. Thus you could have the impression the the script is stuck. To verify, do not hesitate to check the logs with:
 ```bash
 tail -f /the/location/to/builder.log
 ```
