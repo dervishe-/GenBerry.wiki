@@ -49,7 +49,14 @@ As an example i wrote a [pidp11 template](../blob/develop/Templates/pidp11) whic
 
 ## [Several ways to build the system](../wiki/Several-ways-to-build-the-system) ##
 
-## [Acces to the Pi](Networking) ##
+## Acces to the Pi ##
+
+| |[Wireless](Networking#wireless)|[Ethernet](Networking#ethernet-connection)|[USB tethering](Networking#usb-tethering)|[Serial](Serial-console)|
+|:----:|:---:|:---:|:-----------:|:----:|
+|Need ssh| X | X | X | |
+|Internet access| X | X | X | |
+|Watch live boot| | | | X |
+|Connection| |![Ethernet connection](https://raw.githubusercontent.com/dervishe-/GenBerry/develop/Medias/GB_ethernet.webp)|![USB connection](https://raw.githubusercontent.com/dervishe-/GenBerry/develop/Medias/GB_usb.webp)|![Serial connection](https://raw.githubusercontent.com/dervishe-/GenBerry/develop/Medias/GB_serial.webp)|
 
 ## [Localize your Pi](Localization) ##
 
