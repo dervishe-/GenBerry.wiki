@@ -4,7 +4,7 @@
 |:------:|:--------:|--------|-------------|
 |-h| | |Display the help message describing the options|
 |-d|device|`/dev/mmcblk0`|Device to use for install.|
-|-b|type|0, 0W, 1, 2, 3, 3P, `4`|Type of the board: 0 *(Pi0)*, 0W *(Pi0W)*, 1 *(Pi1)*, 2 *(Pi2)*, 3 *(Pi3)*, 3P *(Pi3B+)*, 4 *(4B)*|
+|-b|board|0, 0W, 1, 2, 3, 3P, `4`|Type of the board: 0 *(Pi0)*, 0W *(Pi0W)*, 1 *(Pi1)*, 2 *(Pi2)*, 3 *(Pi3)*, 3P *(Pi3B+)*, 4 *(4B)*|
 |-M|size|32, `64`|Architecture 32 or 64 bits. **This apply only on rPi 3, 3P and 4**|
 |-B|branch|`rpi-X.XX.y`|Install a specific kernel branch (from rPi kernel github repository).|
 |-c|file|/path/to/cfg|Use your own kernel config file.|
