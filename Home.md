@@ -11,6 +11,7 @@ Actually the tested models are:
 * Pi Zero v1.3 (2015)
 * Pi ZeroW v1.1 (2017)
 * Pi 1B v2 (2011,12)
+* Pi 1B+ (20??)
 * Pi 2B v1.1 (2014)
 * Pi 3B v1.2 (2015)
 * Pi 3B+ v? (20??)
