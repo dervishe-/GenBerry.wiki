@@ -16,5 +16,3 @@ git ls-remote https://github.com/raspberrypi/linux | grep -v "pull\|patch" | gre
 ## The network
 
 ![Options about networking](https://raw.githubusercontent.com/dervishe-/GenBerry/develop/Medias/options_install_3.webp)
-
-## The localization
