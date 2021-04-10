@@ -56,10 +56,23 @@ As an example i wrote a [pidp11 template](../blob/develop/Templates/pidp11) whic
 |:----:|:---:|:---:|:-----------:|:----:|
 |Need ssh| X | X | X | |
 |Internet access| X | X | X | |
-|Watch live boot| | | | X |
+|Watch live boot messages| | | | X |
 |Connection| |![Ethernet connection](https://raw.githubusercontent.com/dervishe-/GenBerry/develop/Medias/GB_ethernet.webp)|![USB connection](https://raw.githubusercontent.com/dervishe-/GenBerry/develop/Medias/GB_usb.webp)|![Serial connection](https://raw.githubusercontent.com/dervishe-/GenBerry/develop/Medias/GB_serial.webp)|
 
 ## [Localize your Pi](Localization) ##
 
 ## [Use of qemu](Use-of-qemu) ##
 
+## About building time
+
+Some test about the duration of the build process:
+
+* Basic install on a sdcard for a pi Zero with pre-existing install files
+
+```bash
+time ./GenBerry -b 0 -d /dev/sda --enable-usb-tether --enable-sshd -m ./Work -u dervishe
+
+real	4m36,102s
+user	1m2,188s
+sys	0m28,701s
+```
