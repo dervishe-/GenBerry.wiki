@@ -65,13 +65,14 @@ As an example i wrote a [pidp11 template](../blob/develop/Templates/pidp11) whic
 
 ## About building time
 
-Some test about the duration of the build process:
+Some test about the duration of the build process. Bare in mind that when you use qemu, the tasks of the firstRun.start will be executed during the chroot time. That explain the duration differences between with and without qemu.
 
 ### Basic install on a sdcard for a pi Zero:
 
 ```bash
 time ./GenBerry -b 0 -d /dev/sda --enable-usb-tether --enable-sshd -m ./Work -u dervishe
 ```
+
   - without pre-existing install files (first run)
 
 ```bash
@@ -79,10 +80,33 @@ real	19m38,726s
 user	90m44,391s
 sys 	8m19,119s
 ```
+
   - with pre-existing install files
 
 ```bash
 real	4m36,102s
 user	1m2,188s
 sys	0m28,701s
+```
+
+### Basic install on a sdcard for a pi Zero with qemu:
+
+```bash
+time ./GenBerry -b 0 -d /dev/sda --enable-usb-tether --enable-sshd -m ./Work -u dervishe -f f2fs --use-qemu
+```
+
+  - without pre-existing install files (first run)
+
+```bash
+real	113m2,517s
+user	255m12,556s
+sys	33m47,822s
+```
+
+  - with pre-existing install files
+
+```bash
+real	97m8,086s
+user	159m54,596s
+sys	17m28,860s
 ```
