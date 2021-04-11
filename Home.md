@@ -67,11 +67,21 @@ As an example i wrote a [pidp11 template](../blob/develop/Templates/pidp11) whic
 
 Some test about the duration of the build process:
 
-* Basic install on a sdcard for a pi Zero with pre-existing install files
+### Basic install on a sdcard for a pi Zero:
 
 ```bash
 time ./GenBerry -b 0 -d /dev/sda --enable-usb-tether --enable-sshd -m ./Work -u dervishe
+```
+  - without pre-existing install files (first run)
 
+```bash
+real	19m38,726s
+user	90m44,391s
+sys 	8m19,119s
+```
+  - with pre-existing install files
+
+```bash
 real	4m36,102s
 user	1m2,188s
 sys	0m28,701s
