@@ -17,7 +17,7 @@
 |-w|file|/path/to/cfg|Use your own wpa_supplicant.conf file|
 |-m|dir|`/tmp/bldGenPiImg-XXXXXXXXXX`|Set the working directory.|
 |-T|Template|pidp11, pidp8i |Specify a template to build a specific image.|
-|-u|username|As define in `man useradd`|Create a user on the pi. His default groups are defined in the [config file](../../blob/develop/Configs/GenBerry.cfg) and you will be asked for a password during the install.|
+|-u|username|As define in `man useradd`|Create a user on the pi. His default groups are defined in the [config file](../blob/develop/Configs/GenBerry.cfg) and you will be asked for a password during the install.|
 
 (Defaults value in the table above are `highlighted`)
 
