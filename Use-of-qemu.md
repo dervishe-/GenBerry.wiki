@@ -26,9 +26,11 @@ and that's all.
 GenBerry will use this [template file](../blob/develop/Templates/default) to perform some compilation tasks on the host after the first boot. You can modify it and add some other operations to it. Or if you want a cleaner solution, write a [template](Templates) and use it.
 If you want to add some operations, just add one action by line.
 
-## Notice
+## Caveats
 
 In order to circumvent this [bug](https://bugs.launchpad.net/qemu/+bug/1829459) the script will add `FEATURES="-pid-sandbox"` to the `make.conf` file in the chrooted environment. Once the card has booted, **you can get rid of this option**.
+
+If you use the 32bit mode (with `-M 32` or selecting a pi 0, 0W, 1 or 2) you have to use the f2fs filesystem with `-f f2fs` to bypass this [bug](https://bugs.gentoo.org/681790#c10)
 
 ## Debug
 
