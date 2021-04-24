@@ -15,7 +15,7 @@ sudo GenBerry --enable-usb-tether --enable-sshd
 ```
 Once the image built, you plug it in the pi, and connect the pi to your computer via a USB cable plugged in the pi on the second USB port (NOT in the one for the power, see [picture above](./#Overview)).
 After the boot, you will be able to connect to the pi via ssh as root.
-The ip address are defined ![here](https://github.com/dervishe-/GenBerry/blob/c39b174c13eec980242c4e1290f653c05d7909b0/Configs/GenBerry.cfg#L54)
+The ip addresses are defined [here](https://github.com/dervishe-/GenBerry/blob/c39b174c13eec980242c4e1290f653c05d7909b0/Configs/GenBerry.cfg#L54)
 ```bash
 ifconfig usb0 10.0.1.1 netmask 255.255.255.0
 route add 10.0.1.2 usb0
