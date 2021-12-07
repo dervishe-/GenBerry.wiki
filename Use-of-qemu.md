@@ -28,7 +28,7 @@ If you want to add some operations, just add one action by line.
 
 ## Caveats
 
-In order to circumvent this [bug](https://bugs.launchpad.net/qemu/+bug/1829459) the script will add `FEATURES="-pid-sandbox"` to the `make.conf` file in the chrooted environment. Once the card has booted, **you can get rid of this option**.
+In order to circumvent this [bug](https://gitlab.com/qemu-project/qemu/-/issues/172) the script will add `FEATURES="-pid-sandbox"` to the `make.conf` file in the chrooted environment. Once the card has booted, **you can get rid of this option**.
 
 If you use the 32bit mode (with `-M 32` or selecting a pi 0, 0W, 1 or 2) you have to use the f2fs filesystem with `-f f2fs` to bypass this [bug](https://bugs.gentoo.org/681790#c10)
 
